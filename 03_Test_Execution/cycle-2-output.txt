@@ -1,0 +1,21 @@
+✔ TC-MEM-EP-01 active member with available copy can borrow (1.481208ms)
+✔ TC-MEM-EP-02 inactive member is refused (0.150083ms)
+✔ TC-BOR-EP-01 unavailable copy is refused (0.210083ms)
+✔ TC-BOR-BVA-01 member with two active loans may borrow the third (0.083333ms)
+✔ TC-BOR-BVA-02 member at the three-loan limit is refused another loan (0.065583ms)
+✔ TC-BOR-BVA-03 invalid negative loan count is rejected (0.069875ms)
+✔ TC-BOR-DT-01 active member and available copy are allowed (0.049958ms)
+✔ TC-BOR-DT-02 inactive member and available copy are denied (0.088958ms)
+✔ TC-BOR-DT-03 active member and unavailable copy are denied (0.481791ms)
+✔ TC-RET-ST-01 borrowed loan moves to returned state (0.821708ms)
+✔ TC-RET-ST-02 returned loan cannot be returned a second time (0.249792ms)
+✔ TC-FEE-BVA-01 return on due date has no fine (0.120791ms)
+✔ TC-FEE-BVA-02 return one day late has a one-unit fine (0.248333ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 125.355084

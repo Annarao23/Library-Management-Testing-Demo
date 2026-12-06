@@ -1,0 +1,187 @@
+✔ TC-MEM-EP-01 active member with available copy can borrow (6.51ms)
+✔ TC-MEM-EP-02 inactive member is refused (1.540166ms)
+✔ TC-BOR-EP-01 unavailable copy is refused (0.171125ms)
+✖ TC-BOR-BVA-01 member with two active loans may borrow the third (1.009042ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  false !== true
+  
+      at TestContext.<anonymous> (file:///Users/annaraopatil/Documents/Codex/2026-12-03/using-the-online-examination-doc-as/outputs/library-management-testing-demo/05_Test_Automation/library.test.mjs:15:10)
+      at Test.runInAsyncScope (node:async_hooks:211:14)
+      at Test.run (node:internal/test_runner/test:931:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:629:18)
+      at Test.postRun (node:internal/test_runner/test:1042:19)
+      at Test.run (node:internal/test_runner/test:970:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:629:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: 'strictEqual'
+  }
+
+✔ TC-BOR-BVA-02 member at the three-loan limit is refused another loan (0.111292ms)
+✔ TC-BOR-BVA-03 invalid negative loan count is rejected (0.208583ms)
+✔ TC-BOR-DT-01 active member and available copy are allowed (0.241208ms)
+✔ TC-BOR-DT-02 inactive member and available copy are denied (0.1725ms)
+✔ TC-BOR-DT-03 active member and unavailable copy are denied (1.717042ms)
+✔ TC-RET-ST-01 borrowed loan moves to returned state (0.479666ms)
+✖ TC-RET-ST-02 returned loan cannot be returned a second time (1.340708ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    {
+  +   ok: true,
+  +   status: 'RETURNED'
+  -   ok: false,
+  -   reason: 'LOAN_NOT_ACTIVE'
+    }
+  
+      at TestContext.<anonymous> (file:///Users/annaraopatil/Documents/Codex/2026-12-03/using-the-online-examination-doc-as/outputs/library-management-testing-demo/05_Test_Automation/library.test.mjs:36:10)
+      at Test.runInAsyncScope (node:async_hooks:211:14)
+      at Test.run (node:internal/test_runner/test:931:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:629:18)
+      at Test.postRun (node:internal/test_runner/test:1042:19)
+      at Test.run (node:internal/test_runner/test:970:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:629:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: { ok: true, status: 'RETURNED' },
+    expected: { ok: false, reason: 'LOAN_NOT_ACTIVE' },
+    operator: 'deepStrictEqual'
+  }
+
+✖ TC-FEE-BVA-01 return on due date has no fine (0.149125ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  1 !== 0
+  
+      at TestContext.<anonymous> (file:///Users/annaraopatil/Documents/Codex/2026-12-03/using-the-online-examination-doc-as/outputs/library-management-testing-demo/05_Test_Automation/library.test.mjs:39:10)
+      at Test.runInAsyncScope (node:async_hooks:211:14)
+      at Test.run (node:internal/test_runner/test:931:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:629:18)
+      at Test.postRun (node:internal/test_runner/test:1042:19)
+      at Test.run (node:internal/test_runner/test:970:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:629:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 1,
+    expected: 0,
+    operator: 'strictEqual'
+  }
+
+✖ TC-FEE-BVA-02 return one day late has a one-unit fine (0.075459ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  2 !== 1
+  
+      at TestContext.<anonymous> (file:///Users/annaraopatil/Documents/Codex/2026-12-03/using-the-online-examination-doc-as/outputs/library-management-testing-demo/05_Test_Automation/library.test.mjs:42:10)
+      at Test.runInAsyncScope (node:async_hooks:211:14)
+      at Test.run (node:internal/test_runner/test:931:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:629:18)
+      at Test.postRun (node:internal/test_runner/test:1042:19)
+      at Test.run (node:internal/test_runner/test:970:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:629:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 2,
+    expected: 1,
+    operator: 'strictEqual'
+  }
+
+ℹ tests 13
+ℹ suites 0
+ℹ pass 9
+ℹ fail 4
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 204.940542
+
+✖ failing tests:
+
+test at 05_Test_Automation/library.test.mjs:14:1
+✖ TC-BOR-BVA-01 member with two active loans may borrow the third (1.009042ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  false !== true
+  
+      at TestContext.<anonymous> (file:///Users/annaraopatil/Documents/Codex/2026-12-03/using-the-online-examination-doc-as/outputs/library-management-testing-demo/05_Test_Automation/library.test.mjs:15:10)
+      at Test.runInAsyncScope (node:async_hooks:211:14)
+      at Test.run (node:internal/test_runner/test:931:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:629:18)
+      at Test.postRun (node:internal/test_runner/test:1042:19)
+      at Test.run (node:internal/test_runner/test:970:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:629:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: 'strictEqual'
+  }
+
+test at 05_Test_Automation/library.test.mjs:35:1
+✖ TC-RET-ST-02 returned loan cannot be returned a second time (1.340708ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    {
+  +   ok: true,
+  +   status: 'RETURNED'
+  -   ok: false,
+  -   reason: 'LOAN_NOT_ACTIVE'
+    }
+  
+      at TestContext.<anonymous> (file:///Users/annaraopatil/Documents/Codex/2026-12-03/using-the-online-examination-doc-as/outputs/library-management-testing-demo/05_Test_Automation/library.test.mjs:36:10)
+      at Test.runInAsyncScope (node:async_hooks:211:14)
+      at Test.run (node:internal/test_runner/test:931:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:629:18)
+      at Test.postRun (node:internal/test_runner/test:1042:19)
+      at Test.run (node:internal/test_runner/test:970:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:629:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: { ok: true, status: 'RETURNED' },
+    expected: { ok: false, reason: 'LOAN_NOT_ACTIVE' },
+    operator: 'deepStrictEqual'
+  }
+
+test at 05_Test_Automation/library.test.mjs:38:1
+✖ TC-FEE-BVA-01 return on due date has no fine (0.149125ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  1 !== 0
+  
+      at TestContext.<anonymous> (file:///Users/annaraopatil/Documents/Codex/2026-12-03/using-the-online-examination-doc-as/outputs/library-management-testing-demo/05_Test_Automation/library.test.mjs:39:10)
+      at Test.runInAsyncScope (node:async_hooks:211:14)
+      at Test.run (node:internal/test_runner/test:931:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:629:18)
+      at Test.postRun (node:internal/test_runner/test:1042:19)
+      at Test.run (node:internal/test_runner/test:970:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:629:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 1,
+    expected: 0,
+    operator: 'strictEqual'
+  }
+
+test at 05_Test_Automation/library.test.mjs:41:1
+✖ TC-FEE-BVA-02 return one day late has a one-unit fine (0.075459ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  2 !== 1
+  
+      at TestContext.<anonymous> (file:///Users/annaraopatil/Documents/Codex/2026-12-03/using-the-online-examination-doc-as/outputs/library-management-testing-demo/05_Test_Automation/library.test.mjs:42:10)
+      at Test.runInAsyncScope (node:async_hooks:211:14)
+      at Test.run (node:internal/test_runner/test:931:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:629:18)
+      at Test.postRun (node:internal/test_runner/test:1042:19)
+      at Test.run (node:internal/test_runner/test:970:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:629:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 2,
+    expected: 1,
+    operator: 'strictEqual'
+  }
