@@ -1,0 +1,1 @@
+{"name":"library-management-testing-demo","private":true,"type":"module","scripts":{"test":"node --test 05_Test_Automation/library.test.mjs"}}
